@@ -1,11 +1,11 @@
 /* Final Dimension — site styles. System fonts only: no third-party requests. */
 :root {
-  --bg: #F5F6FA;
+  --bg: #F7F6F5;
   --surface: #FFFFFF;
-  --fg: #14161F;
-  --muted: #565B70;
-  --line: #DFE2EC;
-  --accent: #2F5BFF;
+  --fg: #1C1919;
+  --muted: #5F5858;
+  --line: #E5E0DF;
+  --accent: #8E1B1F;
   --accent-fg: #FFFFFF;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
