@@ -53,7 +53,8 @@ h1, h2, h3 { line-height: 1.15; text-wrap: balance; margin: 0; letter-spacing: -
 /* Home */
 .hero { padding-block: clamp(3.5rem, 10vw, 7.5rem) clamp(3rem, 7vw, 5rem); }
 .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--accent); margin: 0 0 1rem; }
-.hero h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); font-weight: 600; max-width: 14ch; }
+.hero h1 { font-size: clamp(2.2rem, 5.6vw, 4rem); font-weight: 600; line-height: 1.1; max-width: 19ch; }
+.hero h1 .soft { color: var(--muted); }
 .hero p.lead { font-size: clamp(1.1rem, 2.2vw, 1.35rem); color: var(--muted); max-width: var(--text); margin: 1.25rem 0 0; }
 
 .areas { padding-block: 0 clamp(3rem, 7vw, 5rem); }
