@@ -1,0 +1,22 @@
+# Final Dimension GmbH
+
+> Final Dimension GmbH is a software company based in Munich, Germany, founded in December 2026. It develops, publishes and markets apps: mobile apps (iOS and Android), web apps and games.
+
+- Legal name: Final Dimension GmbH (German limited liability company)
+- Address: Mitteisstraße 29B, 80935 München, Germany
+- Managing director: Andreas Hilber
+- Commercial register: Amtsgericht München, HRB 318911
+- Contact: info@finaldimension.de
+- Website languages: English and German
+
+## Pages
+
+- [Home (English)](https://finaldimension.de/): what the company does
+- [Startseite (Deutsch)](https://finaldimension.de/de/): the same in German
+- [Legal notice](https://finaldimension.de/legal-notice/): company details (English translation)
+- [Impressum](https://finaldimension.de/de/impressum/): company details (legally binding German version)
+- [Privacy policy](https://finaldimension.de/privacy/) · [Datenschutzerklärung](https://finaldimension.de/de/datenschutz/)
+
+## Brand
+
+- [Logo (SVG)](https://finaldimension.de/brand/logo-horizontal.svg)

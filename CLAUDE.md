@@ -29,3 +29,11 @@ Corporate website of Final Dimension GmbH (Munich). Static HTML/CSS, no build st
 - **Colours:** Ink `#1C1919`, Paper `#F7F6F5`, Bordeaux `#8E1B1F` (on dark `#C8373D`), Stone `#8A8381`, Mist `#E5E0DF`, White `#FFFFFF`.
 - **Principles:** minimal and refined, with lots of space. Use bordeaux once per view and never for large areas. Prefer fine lines to boxes and shadows. Write short, plain sentences.
 - **Logo use:** keep clear space of at least one cap height around the logo. Minimum width is 120 px / 30 mm; below that, use the mark alone.
+
+## Search & AI visibility
+
+- `robots.txt` allows every crawler, AI crawlers included. Keep it that way unless asked.
+- `sitemap.xml` lists every page with its other-language version. Add new pages there and update `lastmod`.
+- `llms.txt` is a plain summary for AI assistants. Keep the company facts in it current.
+- The home pages carry Organization structured data (JSON-LD). Update it when company facts change, such as the VAT ID.
+- IndexNow key file: `ff2fe2826f63779f5d33662a473bcf5d.txt`. After publishing changes, submit the changed URLs to https://api.indexnow.org/indexnow with this key.
