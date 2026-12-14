@@ -60,6 +60,7 @@ h1, h2, h3 { line-height: 1.15; text-wrap: balance; margin: 0; letter-spacing: -
 .areas { padding-block: 0 clamp(3rem, 7vw, 5rem); }
 .areas ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .areas li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; gap: .5rem; }
+.areas .step { font-size: .8rem; font-weight: 600; letter-spacing: .24em; color: var(--stone, #8A8381); }
 .areas h2 { font-size: 1.2rem; }
 .areas p { margin: 0; color: var(--muted); font-size: 1rem; }
 
